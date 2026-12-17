@@ -50,3 +50,6 @@ crashlytics-build.properties
 
 # Asset Store
 Assets/AssetStoreTools*
+
+# local run artifacts (added during cleanup)
+unity-*.log
